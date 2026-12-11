@@ -24,8 +24,3 @@ jobs:
     - name: Run Unit Tests
     run: ./gradlew test
 
-
-    
-      run: chmod +x gradlew
-    - name: Build with Gradle
-      run: ./gradlew build
